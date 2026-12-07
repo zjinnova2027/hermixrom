@@ -1,7 +1,7 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "game_type": "GBA",
-  "updated_at": "2026-10-23T08:02:07.012Z",
+  "updated_at": "2026-12-07T10:54:10.060Z",
   "games": [
     {
       "id": "gba-20261023-67419a87",
@@ -720,18 +720,6 @@
       "file_name": "gba20261023d84c5755.zip",
       "file_size": 4959623,
       "sha256": "45e5029086e3fcb2dea75f6ac55d53c1aef2eb67c34f2698eefd5d6e9c7cf251",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:02:07.012Z"
-    },
-    {
-      "id": "gba-20261023-41b928c5",
-      "name": "旋转瓦里奥!",
-      "name_en": "WarioWare: Twisted!",
-      "cover_path": "../covers/gba/gba-20261023-41b928c5/cover.webp",
-      "rom_path": "../roms/gba/gba-20261023-41b928c5/game.zip",
-      "file_name": "gba2026102341b928c5.zip",
-      "file_size": 10192640,
-      "sha256": "d2e42d444cb91edc1ffa3569bbb4600a8f1dadc588d1f227d6efaed56f76feb4",
       "revision": 1,
       "updated_at": "2026-10-23T08:02:07.012Z"
     },
