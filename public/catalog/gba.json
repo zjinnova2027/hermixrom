@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "GBA",
-  "updated_at": "2026-12-07T10:54:10.060Z",
+  "updated_at": "2026-12-07T10:54:25.466Z",
   "games": [
     {
       "id": "gba-20261023-67419a87",
@@ -708,18 +708,6 @@
       "file_name": "gba20261023ac57a7a4.zip",
       "file_size": 2025343,
       "sha256": "1f965b81696fd07d931b2d924764ce96cee106f677589004095f1b8e83a45dd6",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:02:07.012Z"
-    },
-    {
-      "id": "gba-20261023-d84c5755",
-      "name": "瓦里奥制造",
-      "name_en": "WarioWare, Inc.: Mega Microgame$!",
-      "cover_path": "../covers/gba/gba-20261023-d84c5755/cover.webp",
-      "rom_path": "../roms/gba/gba-20261023-d84c5755/game.zip",
-      "file_name": "gba20261023d84c5755.zip",
-      "file_size": 4959623,
-      "sha256": "45e5029086e3fcb2dea75f6ac55d53c1aef2eb67c34f2698eefd5d6e9c7cf251",
       "revision": 1,
       "updated_at": "2026-10-23T08:02:07.012Z"
     },

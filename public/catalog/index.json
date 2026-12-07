@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-07T10:54:10.060Z",
+  "updated_at": "2026-12-07T10:54:25.466Z",
   "repositories": {
     "hermixrom": {
       "url": "https://github.com/zjinnova2027/hermixrom",
@@ -15,7 +15,7 @@
       "repository_url": "https://github.com/zjinnova2027/hermixrom",
       "url": "https://raw.githubusercontent.com/zjinnova2027/hermixrom/main/public/catalog/gba.json",
       "fallback_url": "https://gh-proxy.com/https://raw.githubusercontent.com/zjinnova2027/hermixrom/main/public/catalog/gba.json",
-      "updated_at": "2026-12-07T10:54:10.060Z"
+      "updated_at": "2026-12-07T10:54:25.466Z"
     },
     "MD": {
       "repository": "hermixrom",
