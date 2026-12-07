@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "CPS1",
-  "updated_at": "2026-10-27T09:18:16.592Z",
+  "updated_at": "2026-12-07T10:55:01.428Z",
   "games": [
     {
       "id": "cps1-20261022-c2880e94",
@@ -26,18 +26,6 @@
       "revision": 3,
       "updated_at": "2026-10-23T07:06:28.491Z",
       "name_en": "Captain Commando"
-    },
-    {
-      "id": "cps1-20261022-5835c914",
-      "name": "雌虎战机",
-      "cover_path": "../covers/cps1/cps1-20261022-5835c914/cover.webp",
-      "rom_path": "../roms/cps1/cps1-20261022-5835c914/cawing.zip",
-      "file_name": "cawing.zip",
-      "file_size": 1440062,
-      "sha256": "16604163bdf26e82b6495c7e4e0d0e1c3cf6a644a9e263b84a6c8b7519929755",
-      "revision": 3,
-      "updated_at": "2026-10-23T07:06:28.491Z",
-      "name_en": "Carrier Air Wing"
     },
     {
       "id": "cps1-20261022-fd28d805",
