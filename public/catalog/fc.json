@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:46:34.257Z",
+  "updated_at": "2026-12-09T01:47:42.363Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -84,18 +84,6 @@
       "file_name": "fc202610236ec6e178.zip",
       "file_size": 297289,
       "sha256": "70c5831bfafd7ed00b78fc3f9c0b962f822e38e770b3a001b7bd250716c909de",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-e04aac4f",
-      "name": "龙珠Z3 烈战人造人",
-      "name_en": "Dragon Ball Z III: Ressen Jinzou Ningen",
-      "cover_path": "../covers/fc/fc-20261023-e04aac4f/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-e04aac4f/game.zip",
-      "file_name": "fc20261023e04aac4f.zip",
-      "file_size": 267437,
-      "sha256": "da0707f9fdb8e9fb42863f7a8aade038a35046688e928e43e82c8bf8c00de67a",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
