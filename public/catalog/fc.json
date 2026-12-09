@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:45:19.026Z",
+  "updated_at": "2026-12-09T01:46:09.226Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -48,18 +48,6 @@
       "file_name": "fc202610236fe740f3.zip",
       "file_size": 344638,
       "sha256": "5281680a0542a4f79dd060133cf11a65f23da8ad0a0404fb0e74ce904ea8cebb",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-3d32d60e",
-      "name": "龙珠 神龙之谜",
-      "name_en": "Dragon Ball: Shenron no Nazo",
-      "cover_path": "../covers/fc/fc-20261023-3d32d60e/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-3d32d60e/game.zip",
-      "file_name": "fc202610233d32d60e.zip",
-      "file_size": 106336,
-      "sha256": "b1d5910930aa19666f75f74a2adc139f075958a62c5ef1b9797d990832bb2a56",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
