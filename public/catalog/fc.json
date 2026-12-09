@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:43:36.476Z",
+  "updated_at": "2026-12-09T01:43:57.372Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -948,18 +948,6 @@
       "file_name": "fc202610238307d7cc.zip",
       "file_size": 262578,
       "sha256": "4bab225318284ad826bd5193eba39aad9b7d663c4bb9c9f5a833dd9f8da8ab98",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-b53fdc2f",
-      "name": "忍者神龟2",
-      "name_en": "Teenage Mutant Ninja Turtles 2",
-      "cover_path": "../covers/fc/fc-20261023-b53fdc2f/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-b53fdc2f/game.zip",
-      "file_name": "fc20261023b53fdc2f.zip",
-      "file_size": 258412,
-      "sha256": "605bc978d897ef0a5f058028278bef02f8c885f2cf1e15a025f9e9488dc44614",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
