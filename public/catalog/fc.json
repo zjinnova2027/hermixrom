@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:51:12.094Z",
+  "updated_at": "2026-12-09T01:51:28.145Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -408,18 +408,6 @@
       "file_name": "fc20261023db6ffb7c.zip",
       "file_size": 37292,
       "sha256": "b7eaccee6eb1e0a07b619c2079a6b6c8a619a62057b74ab1101ac2f6e798de27",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-1d9275ce",
-      "name": "北斗神拳2",
-      "name_en": "Hokuto No Ken 2 - Seikimatsu Kyuuseishu Densetsu",
-      "cover_path": "../covers/fc/fc-20261023-1d9275ce/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-1d9275ce/game.zip",
-      "file_name": "fc202610231d9275ce.zip",
-      "file_size": 60841,
-      "sha256": "67a8c8b6d2025837a5eab6505a602ac6055749828318016eb53ceeb925fb9e80",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
