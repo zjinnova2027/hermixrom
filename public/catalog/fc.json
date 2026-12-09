@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:53:22.551Z",
+  "updated_at": "2026-12-09T01:57:01.381Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -592,18 +592,6 @@
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
     {
-      "id": "fc-20261023-135a4246",
-      "name": "对决弹球",
-      "name_en": "SHUFFLEPUCK CAFE",
-      "cover_path": "../covers/fc/fc-20261023-135a4246/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-135a4246/game.zip",
-      "file_name": "fc20261023135a4246.zip",
-      "file_size": 61732,
-      "sha256": "4d3f4eaeb6d6114cc3db350b59b4633c409a555cd93ff53722814f9a243f633b",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
       "id": "fc-20261023-a0e798bb",
       "name": "导弹坦克",
       "name_en": "Missile Tank",
@@ -612,18 +600,6 @@
       "file_name": "fc20261023a0e798bb.zip",
       "file_size": 27061,
       "sha256": "391100ccfb3929e455eb6f4de818d4dfca25061cd912d193aeaf75d87c110334",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-38c60c34",
-      "name": "封神榜",
-      "name_en": "Feng Shen Bang",
-      "cover_path": "../covers/fc/fc-20261023-38c60c34/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-38c60c34/game.zip",
-      "file_name": "fc2026102338c60c34.zip",
-      "file_size": 426832,
-      "sha256": "a631ad055e3bdc80316becaf567bb1185d31dd5bb64b719fd2bb74e4afcc326c",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
@@ -676,18 +652,6 @@
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
     {
-      "id": "fc-20261023-836c8d1f",
-      "name": "异形3",
-      "name_en": "Alien 3",
-      "cover_path": "../covers/fc/fc-20261023-836c8d1f/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-836c8d1f/game.zip",
-      "file_name": "fc20261023836c8d1f.zip",
-      "file_size": 81590,
-      "sha256": "4597924f5c6dda642cc1cd9d224e0bd32782462cb27a11bad32a7bb561301d5b",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
       "id": "fc-20261023-8662a4b3",
       "name": "彩虹岛2",
       "name_en": "RAINBOW ISLANDS - THE STORY OF BUBBLE BOBBLE 2",
@@ -720,18 +684,6 @@
       "file_name": "fc20261023988edf93.zip",
       "file_size": 144691,
       "sha256": "904f0b9c098a65a13e2c830868446ea34175fc8043e033c6763667251f86d694",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-7238022a",
-      "name": "忍者战士",
-      "name_en": "Dragon Ninja",
-      "cover_path": "../covers/fc/fc-20261023-7238022a/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-7238022a/game.zip",
-      "file_name": "fc202610237238022a.zip",
-      "file_size": 126518,
-      "sha256": "b53bdcbd9ef60cfe04431ed131f718ddd68ebc56188e8023c7d712518042c8dd",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
@@ -880,18 +832,6 @@
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
     {
-      "id": "fc-20261023-97f48890",
-      "name": "恐龙战队",
-      "name_en": "Kyouryuu Sentai Juranger",
-      "cover_path": "../covers/fc/fc-20261023-97f48890/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-97f48890/game.zip",
-      "file_name": "fc2026102397f48890.zip",
-      "file_size": 134856,
-      "sha256": "0ccdec0787cd33e3d1e0bf4c2469782e519370404b880744ef9f4108e670eaac",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
       "id": "fc-20261023-c347ea3f",
       "name": "惩罚者",
       "name_en": "PUNISHER",
@@ -964,18 +904,6 @@
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
     {
-      "id": "fc-20261023-c7ef8380",
-      "name": "斧王",
-      "name_en": "ASTYANAX",
-      "cover_path": "../covers/fc/fc-20261023-c7ef8380/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-c7ef8380/game.zip",
-      "file_name": "fc20261023c7ef8380.zip",
-      "file_size": 140013,
-      "sha256": "94ee5df06081a8b6a33cc5898d5fa82c98e3d822bafe741e952794dcea919f32",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
       "id": "fc-20261023-b18aee8c",
       "name": "星际战士",
       "name_en": "Raf World",
@@ -1032,18 +960,6 @@
       "file_name": "fc20261023c3eb95f1.zip",
       "file_size": 147048,
       "sha256": "ee628472d8164f162e685c2612aa153feddd3d364e201e214a17ced31f801deb",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-0d37e018",
-      "name": "机械战警 3",
-      "name_en": "Robocop 3",
-      "cover_path": "../covers/fc/fc-20261023-0d37e018/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-0d37e018/game.zip",
-      "file_name": "fc202610230d37e018.zip",
-      "file_size": 89827,
-      "sha256": "23c1cf3900ed5347a1978939b0ea8370404ab250611f375b1c876341050e72f5",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
@@ -1264,66 +1180,6 @@
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
     {
-      "id": "fc-20261023-885b7ed0",
-      "name": "炸弹人",
-      "name_en": "BOMBER MAN",
-      "cover_path": "../covers/fc/fc-20261023-885b7ed0/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-885b7ed0/game.zip",
-      "file_name": "fc20261023885b7ed0.zip",
-      "file_size": 16034,
-      "sha256": "2b831dc444d2f61a6bda81d42307b8f8bb00c049fb4ff1a93ef915aff9787d4d",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-64022de6",
-      "name": "炸弹人2",
-      "name_en": "Bomberman II",
-      "cover_path": "../covers/fc/fc-20261023-64022de6/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-64022de6/game.zip",
-      "file_name": "fc2026102364022de6.zip",
-      "file_size": 67433,
-      "sha256": "2217f4a497ddb58372a081138b6aa7d4ef3d4205df5a38b45a591428a88e00c4",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-1ea3925c",
-      "name": "热血硬派",
-      "name_en": "NEKKETSU KOUHA - KUNIO KUN",
-      "cover_path": "../covers/fc/fc-20261023-1ea3925c/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-1ea3925c/game.zip",
-      "file_name": "fc202610231ea3925c.zip",
-      "file_size": 69222,
-      "sha256": "2bf5f7a76a8234bba41b8aae9d3a31f472cbe1b7b061d79a20faacd3006911f2",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-068da08c",
-      "name": "爆烈蝙幅b",
-      "name_en": "Dynamite Batman",
-      "cover_path": "../covers/fc/fc-20261023-068da08c/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-068da08c/game.zip",
-      "file_name": "fc20261023068da08c.zip",
-      "file_size": 209103,
-      "sha256": "929417a6f2f399ad72e183aa9f6e70bae7055e0bac3c64bcf83f664a9dde7877",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-42a33654",
-      "name": "特种部队",
-      "name_en": "G.I. Joe: A Real American Hero",
-      "cover_path": "../covers/fc/fc-20261023-42a33654/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-42a33654/game.zip",
-      "file_name": "fc2026102342a33654.zip",
-      "file_size": 216749,
-      "sha256": "7c2e0bf99a66fbedf4beddcb1ed3583c06da824502e179353e5e01a154a1ec20",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
       "id": "fc-20261023-b088b0ee",
       "name": "猪小弟",
       "name_en": "POOYAN",
@@ -1332,30 +1188,6 @@
       "file_name": "fc20261023b088b0ee.zip",
       "file_size": 15631,
       "sha256": "94112c7df7239fd8a4798b19e2ec22e3b0b75ddb738ec669bb2153465b34f00f",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-e18790c1",
-      "name": "王国战士",
-      "name_en": "KING'S KNIGHT",
-      "cover_path": "../covers/fc/fc-20261023-e18790c1/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-e18790c1/game.zip",
-      "file_name": "fc20261023e18790c1.zip",
-      "file_size": 42049,
-      "sha256": "4b487b9c1d4b210b7692ffc128a885da3d590a6f9bcfe4bd05f8f8421f5a6131",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-8d34540f",
-      "name": "王子外传",
-      "name_en": "akumajou special - boku dracula kun",
-      "cover_path": "../covers/fc/fc-20261023-8d34540f/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-8d34540f/game.zip",
-      "file_name": "fc202610238d34540f.zip",
-      "file_size": 142726,
-      "sha256": "41e95f492702a864bc667d508992db8c8baf3fafd947298327fa114574037814",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
@@ -1384,18 +1216,6 @@
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
     {
-      "id": "fc-20261023-4cf67e98",
-      "name": "笑傲江湖",
-      "name_en": "The Smiling, Proud Wanderer",
-      "cover_path": "../covers/fc/fc-20261023-4cf67e98/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-4cf67e98/game.zip",
-      "file_name": "fc202610234cf67e98.zip",
-      "file_size": 429563,
-      "sha256": "138eef39beed4cceb366810c7a05fd0002f544864ab1ef526b295256543c4f69",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
       "id": "fc-20261023-afee5de4",
       "name": "第一的血",
       "name_en": "RAMBO",
@@ -1416,18 +1236,6 @@
       "file_name": "fc20261023a2abb0bc.zip",
       "file_size": 16029,
       "sha256": "be565eb4b5c3f1ab0fcbe78eb4a17701d0295bca1c1add7a40a414236290898f",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-4afebdc6",
-      "name": "终东坦克大战",
-      "name_en": "Great Tank",
-      "cover_path": "../covers/fc/fc-20261023-4afebdc6/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-4afebdc6/game.zip",
-      "file_name": "fc202610234afebdc6.zip",
-      "file_size": 124199,
-      "sha256": "ede5d320f078d041dadaf74a33e9f849a09e2b054597b71dce75ff808be95a5e",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
@@ -1480,18 +1288,6 @@
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
     {
-      "id": "fc-20261023-75b7e9a9",
-      "name": "脱狱",
-      "name_en": "P.O.W.: Prisoners of War",
-      "cover_path": "../covers/fc/fc-20261023-75b7e9a9/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-75b7e9a9/game.zip",
-      "file_name": "fc2026102375b7e9a9.zip",
-      "file_size": 115001,
-      "sha256": "43c5d1e5c99840b2dc9517a48af7064b6ff9d51b894e335e65188c021a31192c",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
       "id": "fc-20261023-387c9a5f",
       "name": "脱狱2",
       "name_en": "Cross Fire",
@@ -1500,18 +1296,6 @@
       "file_name": "fc20261023387c9a5f.zip",
       "file_size": 128135,
       "sha256": "1ed76e6f36655059497d1beef746121cef497566318241ad9017943e19014264",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-9aa7d212",
-      "name": "花式撞球",
-      "name_en": "Side Pocket",
-      "cover_path": "../covers/fc/fc-20261023-9aa7d212/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-9aa7d212/game.zip",
-      "file_name": "fc202610239aa7d212.zip",
-      "file_size": 52870,
-      "sha256": "50fcfd17366efa7eb0c2d64d654f293338a0d342cc7269788f7c2c2a583f0e8f",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
@@ -1624,18 +1408,6 @@
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
     {
-      "id": "fc-20261023-b758d301",
-      "name": "赤色要塞",
-      "name_en": "Jackal",
-      "cover_path": "../covers/fc/fc-20261023-b758d301/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-b758d301/game.zip",
-      "file_name": "fc20261023b758d301.zip",
-      "file_size": 81284,
-      "sha256": "def0312671331678f76ba6fbca053e78081cf4e2a444c1cbe4f3a9659b28bae1",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
       "id": "fc-20261023-5d8499c6",
       "name": "超人学学院",
       "name_en": "ATTACK ANIMAL GAKUEN",
@@ -1728,18 +1500,6 @@
       "file_name": "fc202610230b2a1359.zip",
       "file_size": 150108,
       "sha256": "06ed394282d0dddb547070f1d1131efeaba47502b2a278470fa49a67390ffec4",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-150f5da0",
-      "name": "铁血战士",
-      "name_en": "Predator",
-      "cover_path": "../covers/fc/fc-20261023-150f5da0/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-150f5da0/game.zip",
-      "file_name": "fc20261023150f5da0.zip",
-      "file_size": 94804,
-      "sha256": "ead3f4b80426c54fb2e20dc4cabc890d82a37ab2a7caf97446c95bc90da1986e",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
@@ -1848,18 +1608,6 @@
       "file_name": "fc202610235ca87b80.zip",
       "file_size": 122918,
       "sha256": "93d73a58053d57b8c1feb16ec4e9a63a232ffb031c5775cac333e87165dec534",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-068731b3",
-      "name": "魂斗罗X",
-      "name_en": "Contra X",
-      "cover_path": "../covers/fc/fc-20261023-068731b3/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-068731b3/game.zip",
-      "file_name": "fc20261023068731b3.zip",
-      "file_size": 103745,
-      "sha256": "07dd83368694e5c7a19c6c9d06d7025a23a67a491e000c415e504b7e3b9ef939",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
