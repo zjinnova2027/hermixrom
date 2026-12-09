@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:48:40.230Z",
+  "updated_at": "2026-12-09T01:48:55.260Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -252,18 +252,6 @@
       "file_name": "fc20261023e22e0b76.zip",
       "file_size": 105567,
       "sha256": "f6d247ae097c89e0a7721bce87de1cd295134aa6929de8bbd9c5bffb0bea9000",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-3ae88e99",
-      "name": "人间兵器",
-      "name_en": "Code Name Viper",
-      "cover_path": "../covers/fc/fc-20261023-3ae88e99/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-3ae88e99/game.zip",
-      "file_name": "fc202610233ae88e99.zip",
-      "file_size": 140026,
-      "sha256": "eb9561b76b58db2cbb545535c55a52fdcd0f933d8f98eb360cc9ac0faa1dce17",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
