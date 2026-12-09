@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:52:58.986Z",
+  "updated_at": "2026-12-09T01:53:11.165Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -492,18 +492,6 @@
       "file_name": "fc202610236619716c.zip",
       "file_size": 37275,
       "sha256": "1d446633137eadca366724008d4bd036f60b2fb716a9cc26e38185b8f23a48f4",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-f6f36555",
-      "name": "圣斗士星矢",
-      "name_en": "Saint Seiya - Ougon Densetsu Kanketsu Hen",
-      "cover_path": "../covers/fc/fc-20261023-f6f36555/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-f6f36555/game.zip",
-      "file_name": "fc20261023f6f36555.zip",
-      "file_size": 123796,
-      "sha256": "4660a553833701dfe5cd1a39403315169d00069ff32f11cc234d1caab1e7454c",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
