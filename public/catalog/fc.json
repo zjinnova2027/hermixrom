@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:43:57.372Z",
+  "updated_at": "2026-12-09T01:44:14.471Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -1044,18 +1044,6 @@
       "file_name": "fc2026102309845fed.zip",
       "file_size": 167157,
       "sha256": "758702f280d28a516acda150c2c5712a84b021e093907a5ad7d3bb7907b0101c",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-50e206b4",
-      "name": "忍者龙剑传3",
-      "name_en": "Ninja Gaiden III: The Ancient Ship of Doom",
-      "cover_path": "../covers/fc/fc-20261023-50e206b4/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-50e206b4/game.zip",
-      "file_name": "fc2026102350e206b4.zip",
-      "file_size": 166570,
-      "sha256": "fb56612992139ef4f55a22c0d4b66adac78e5b8a201f748d86d5ecd9d4429f02",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
