@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:48:55.260Z",
+  "updated_at": "2026-12-09T01:50:59.758Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -336,18 +336,6 @@
       "file_name": "fc2026102378a870de.zip",
       "file_size": 39679,
       "sha256": "6ba062e7222a35fda88ae194057c09a10850161839b8651dac25436a131501b4",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-073d36ff",
-      "name": "冒险岛3",
-      "name_en": "Adventure Island III",
-      "cover_path": "../covers/fc/fc-20261023-073d36ff/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-073d36ff/game.zip",
-      "file_name": "fc20261023073d36ff.zip",
-      "file_size": 143631,
-      "sha256": "b54bb3eb188c6e7a944445180000963b5be108b28157a5d99d5d305c05476e58",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
