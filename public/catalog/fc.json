@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:46:09.226Z",
+  "updated_at": "2026-12-09T01:46:34.257Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -60,18 +60,6 @@
       "file_name": "fc20261023174f4498.zip",
       "file_size": 154440,
       "sha256": "2aa6e5e37434ab3100db4bbfe9898a2716a5b5b4d2e3893221ad5cc225cbfe22",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-4e963598",
-      "name": "龙珠3 悟空传",
-      "name_en": "Dragon Ball 3: Gokuu Den",
-      "cover_path": "../covers/fc/fc-20261023-4e963598/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-4e963598/game.zip",
-      "file_name": "fc202610234e963598.zip",
-      "file_size": 228110,
-      "sha256": "344509798095ce18988b241b2fbcbef3794687331bb6afbd750e1970ed6b878c",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
