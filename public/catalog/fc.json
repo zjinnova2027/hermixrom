@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:50:59.758Z",
+  "updated_at": "2026-12-09T01:51:12.094Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -324,18 +324,6 @@
       "file_name": "fc2026102300dbfbdd.zip",
       "file_size": 110448,
       "sha256": "0d2eb311a7229ee9b399d56c5e2f9249e179f3bfe538dbee8775ac28b1a01a62",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-78a870de",
-      "name": "冒险岛一代",
-      "name_en": "Hudson's Adventure Island",
-      "cover_path": "../covers/fc/fc-20261023-78a870de/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-78a870de/game.zip",
-      "file_name": "fc2026102378a870de.zip",
-      "file_size": 39679,
-      "sha256": "6ba062e7222a35fda88ae194057c09a10850161839b8651dac25436a131501b4",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
