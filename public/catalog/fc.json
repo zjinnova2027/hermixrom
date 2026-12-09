@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:48:24.251Z",
+  "updated_at": "2026-12-09T01:48:40.230Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -204,18 +204,6 @@
       "file_name": "fc20261023555c2027.zip",
       "file_size": 144878,
       "sha256": "8f535b383be3e68a7408e5f3fa71573b6a87fb6c8baa95aaebc60940486139ad",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-2c20b0f5",
-      "name": "不动明王传",
-      "name_en": "Fudou Myouou Den",
-      "cover_path": "../covers/fc/fc-20261023-2c20b0f5/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-2c20b0f5/game.zip",
-      "file_name": "fc202610232c20b0f5.zip",
-      "file_size": 172409,
-      "sha256": "439c107ec10f93f67f44bd987c7b34fb88a2934a5180c650c839d81adbe07633",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
