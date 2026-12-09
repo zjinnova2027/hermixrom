@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:51:28.145Z",
+  "updated_at": "2026-12-09T01:51:48.090Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -420,18 +420,6 @@
       "file_name": "fc20261023c25d43ec.zip",
       "file_size": 99444,
       "sha256": "1e7d4d9be1c826a15ee73675bced6322a1bc9779e381d7d1dead5808aa9dd5ef",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-6d2bce3e",
-      "name": "双截龙一代",
-      "name_en": "Double Dragon",
-      "cover_path": "../covers/fc/fc-20261023-6d2bce3e/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-6d2bce3e/game.zip",
-      "file_name": "fc202610236d2bce3e.zip",
-      "file_size": 140679,
-      "sha256": "8af5abf5684e5ca2915212d60e88058313a9189053a0939960709152d5d60bcc",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
