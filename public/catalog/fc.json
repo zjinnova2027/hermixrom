@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-11-05T02:29:04.328Z",
+  "updated_at": "2026-12-09T01:43:36.476Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -36,18 +36,6 @@
       "file_name": "fc202610237080c14a.zip",
       "file_size": 79970,
       "sha256": "27b3ad4804e744686c5b61ee0c92358e48b228b96887ef6fa00f81d6b8079dee",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-5f4596bc",
-      "name": "1944",
-      "name_en": "1944: The Loop Master",
-      "cover_path": "../covers/fc/fc-20261023-5f4596bc/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-5f4596bc/game.zip",
-      "file_name": "fc202610235f4596bc.zip",
-      "file_size": 80468,
-      "sha256": "85ab4f6b024bcb524c6ecbb0cddd1b358af3e2f95bfebbdc38739daff076dd0f",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
