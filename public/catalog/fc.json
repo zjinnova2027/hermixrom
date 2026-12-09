@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:47:42.363Z",
+  "updated_at": "2026-12-09T01:47:59.374Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -180,18 +180,6 @@
       "file_name": "fc202610236be69259.zip",
       "file_size": 146312,
       "sha256": "b007af20571de1b4a22dccad6273bbf95885b650b841163afc1550c18df92f54",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-05ad52ad",
-      "name": "SD高达",
-      "name_en": "Great Battle Cyber",
-      "cover_path": "../covers/fc/fc-20261023-05ad52ad/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-05ad52ad/game.zip",
-      "file_name": "fc2026102305ad52ad.zip",
-      "file_size": 207660,
-      "sha256": "54b436062a90aab1e529ea2a8fc8ef3dcc8238ecf1d16ee4de2c6eb93c6f5c6d",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
