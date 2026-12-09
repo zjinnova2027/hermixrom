@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "CPS1",
-  "updated_at": "2026-12-09T01:42:40.642Z",
+  "updated_at": "2026-12-09T01:42:58.580Z",
   "games": [
     {
       "id": "cps1-20261022-c2880e94",
@@ -146,18 +146,6 @@
       "revision": 3,
       "updated_at": "2026-10-23T07:06:28.491Z",
       "name_en": "Mega Man: The Power Battle"
-    },
-    {
-      "id": "cps1-20261022-f27f5a65",
-      "name": "战场之狼2",
-      "cover_path": "../covers/cps1/cps1-20261022-f27f5a65/cover.webp",
-      "rom_path": "../roms/cps1/cps1-20261022-f27f5a65/mercs.zip",
-      "file_name": "mercs.zip",
-      "file_size": 1754056,
-      "sha256": "e6ad897e4dbb8a5fa3b7c4e5445e818fac2961569a6a6c0cac49d68ac91e9986",
-      "revision": 3,
-      "updated_at": "2026-10-23T07:06:28.491Z",
-      "name_en": "Mercs"
     },
     {
       "id": "cps1-20261022-f28d60e1",
