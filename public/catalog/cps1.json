@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "CPS1",
-  "updated_at": "2026-12-07T10:55:01.428Z",
+  "updated_at": "2026-12-09T01:42:40.642Z",
   "games": [
     {
       "id": "cps1-20261022-c2880e94",
@@ -338,18 +338,6 @@
       "revision": 3,
       "updated_at": "2026-10-23T07:06:28.491Z",
       "name_en": "U.N. Squadron"
-    },
-    {
-      "id": "cps1-20261022-58e242a1",
-      "name": "威虎战机",
-      "cover_path": "../covers/cps1/cps1-20261022-58e242a1/cover.webp",
-      "rom_path": "../roms/cps1/cps1-20261022-58e242a1/varth.zip",
-      "file_name": "varth.zip",
-      "file_size": 1544886,
-      "sha256": "c5c05a7813cd44d2c0167f96b9184b1f0d0c2a2239dd42251e3237f2ccce7208",
-      "revision": 3,
-      "updated_at": "2026-10-23T07:06:28.491Z",
-      "name_en": "Varth: Operation Thunderstorm"
     },
     {
       "id": "cps1-20261022-da454b02",
