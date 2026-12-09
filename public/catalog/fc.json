@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:51:48.090Z",
+  "updated_at": "2026-12-09T01:52:41.701Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -468,18 +468,6 @@
       "file_name": "fc20261023b7c67b62.zip",
       "file_size": 82928,
       "sha256": "f56865c8fd174d787e132eef3c0521ba8473ad3e771945bb24963276633b7aa5",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-b6f1b845",
-      "name": "古巴战士",
-      "name_en": "Guerrilla War",
-      "cover_path": "../covers/fc/fc-20261023-b6f1b845/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-b6f1b845/game.zip",
-      "file_name": "fc20261023b6f1b845.zip",
-      "file_size": 124674,
-      "sha256": "7ac38a7c9f5b0dd752811b26f3f69c08499ef0a9899a83a9fe520b0706832c6c",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
