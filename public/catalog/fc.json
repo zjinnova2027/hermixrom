@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:45:06.246Z",
+  "updated_at": "2026-12-09T01:45:19.026Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -48,18 +48,6 @@
       "file_name": "fc202610236fe740f3.zip",
       "file_size": 344638,
       "sha256": "5281680a0542a4f79dd060133cf11a65f23da8ad0a0404fb0e74ce904ea8cebb",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-66d0687f",
-      "name": "第二次超级机器人大战",
-      "name_en": "Dai-2-Ji Super Robot Taisen",
-      "cover_path": "../covers/fc/fc-20261023-66d0687f/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-66d0687f/game.zip",
-      "file_name": "fc2026102366d0687f.zip",
-      "file_size": 227402,
-      "sha256": "c25762abce4ec9a01cc49b57eb0db8fff71c17644b1e6957fd16487cdb1b7acc",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
