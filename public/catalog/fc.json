@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:44:14.471Z",
+  "updated_at": "2026-12-09T01:45:06.246Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -48,18 +48,6 @@
       "file_name": "fc202610236fe740f3.zip",
       "file_size": 344638,
       "sha256": "5281680a0542a4f79dd060133cf11a65f23da8ad0a0404fb0e74ce904ea8cebb",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-52ec7c69",
-      "name": "B-计划",
-      "name_en": "B-WINGS",
-      "cover_path": "../covers/fc/fc-20261023-52ec7c69/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-52ec7c69/game.zip",
-      "file_name": "fc2026102352ec7c69.zip",
-      "file_size": 25081,
-      "sha256": "ffb00c1d62ff2ef5c122c746d47eda079a0902fc5f016a51aac2f617e119e9cf",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
