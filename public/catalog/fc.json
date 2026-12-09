@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "game_type": "FC",
-  "updated_at": "2026-12-09T01:52:41.701Z",
+  "updated_at": "2026-12-09T01:52:58.986Z",
   "games": [
     {
       "id": "fc-20261023-b9ae6f48",
@@ -492,18 +492,6 @@
       "file_name": "fc202610236619716c.zip",
       "file_size": 37275,
       "sha256": "1d446633137eadca366724008d4bd036f60b2fb716a9cc26e38185b8f23a48f4",
-      "revision": 1,
-      "updated_at": "2026-10-23T08:50:10.558Z"
-    },
-    {
-      "id": "fc-20261023-12b2b65a",
-      "name": "回到未来2 & 3",
-      "name_en": "Back to the Future 2 & 3",
-      "cover_path": "../covers/fc/fc-20261023-12b2b65a/cover.webp",
-      "rom_path": "../roms/fc/fc-20261023-12b2b65a/game.zip",
-      "file_name": "fc2026102312b2b65a.zip",
-      "file_size": 131209,
-      "sha256": "7cad5e0a071403e35e7033d2cbee06f6320bd2262c466d7d9e2fa8d951cd059e",
       "revision": 1,
       "updated_at": "2026-10-23T08:50:10.558Z"
     },
